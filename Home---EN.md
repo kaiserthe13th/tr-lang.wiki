@@ -8,7 +8,7 @@ It is a language made in order to make programming language syntax closer to Tur
 It is a [stack-oriented]() language and uses [reverse-polish notation]().
 
 # Links
-- [Specification]()
+- [Specification](https://github.com/kaiserthe13th/tr-lang/wiki/Specification-EN)
 - - [Datatypes]()
 - - [Keywords]()
 - [What's Implemented?](https://github.com/kaiserthe13th/tr-lang/blob/master/README.md#what-has-been-implemented)
