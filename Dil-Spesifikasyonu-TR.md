@@ -1,0 +1,63 @@
+# Dil Spesifikasyonu
+
+#### ❕ Aşağıdakilerin hiçbiri tamamlanmamıştır
+
+## Veri Tipleri
+
+### Yazı
+
+```py
+"Bu bir yazı\n"
+'Merhaba, Dünya!\n'
+```
+
+### Sayı
+
+```py
+10328
+142.32
+```
+
+### Boolean
+
+```py
+doğru
+yanlış
+```
+## Anahtar Kelimeler
+
+### de
+verş tiplerini ekrana yazmak için kullanılır
+```py
+"Merhaba, Dünya!\n" de
+1232 de ' ' de
+doğru de
+```
+#### Stdout
+```stdout
+Merhaba, Dünya!
+1232 doğru
+```
+
+### ise
+tr-lang'da if ifadesi
+koşulları kontrol etmek için kullanılır
+```py
+10 0 > ise
+  "Merhaba\n" de
+son
+```
+
+### yoksa
+tr-lang'da else ifadesi
+kontrol edilen koşullar geçersizse birşeyler yap
+```py
+10 0 < ise
+  "Buraya nasıl geldik?\n" de
+yoksa
+  "Evren hala çalışıyor!\n" de
+son
+```
+
+### son
+ise-yoksa bloğunu bitirir
