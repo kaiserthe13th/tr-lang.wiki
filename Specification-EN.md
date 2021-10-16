@@ -39,6 +39,12 @@ Hello, World!
 1232 doğru
 ```
 
+### kpy
+copies a variable
+```py
+10 kpy de de
+```
+
 ### ise
 if statement in tr-lang
 check conditions!
@@ -59,8 +65,18 @@ yoksa
 son
 ```
 
+### iken
+while statement in tr-lang
+used to repeat something on a condition
+```py
+10
+:. kpy 0 < iken
+  kpy de
+son
+```
+
 ### son
-ends an if block
+ends an if-else or while block
 
 ## Comments
 so how do you comment code? just start a block comment with `-*` and end it with `*-`
