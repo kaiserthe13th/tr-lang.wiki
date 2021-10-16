@@ -39,12 +39,28 @@ Merhaba, Dünya!
 1232 doğru
 ```
 
+### kpy
+bir değişkeni kopyalar
+```py
+10 kpy de de
+```
+
 ### ise
 tr-lang'da if ifadesi
 koşulları kontrol etmek için kullanılır
 ```py
 10 0 > ise
   "Merhaba\n" de
+son
+```
+
+### iken
+tr-lang'da while ifadesi
+bir koşula göre tekrarla
+```py
+10
+:. kpy 0 < iken
+  kpy de
 son
 ```
 
