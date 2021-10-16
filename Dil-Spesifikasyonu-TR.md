@@ -61,3 +61,10 @@ son
 
 ### son
 ise-yoksa bloğunu bitirir
+
+## Commentler
+kodunuzu nasıl commentlersiniz? sadece `-*` ile bir blok comment başlatın ve `*-` ile sonlandırın
+```
+-* Bu tr-lang tarafından görmezden gelinecek *-
+-* "Bu hiç bir şey yapmayacak" de *-
+```
