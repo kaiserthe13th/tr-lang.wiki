@@ -70,7 +70,7 @@ while statement in tr-lang
 used to repeat something on a condition
 ```py
 10
-:. kpy 0 < iken
+:. kpy 0 > iken
   kpy de
 son
 ```
