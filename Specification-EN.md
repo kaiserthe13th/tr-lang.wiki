@@ -61,3 +61,10 @@ son
 
 ### son
 ends an if block
+
+## Comments
+so how do you comment code? just start a block comment with `-*` and end it with `*-`
+```
+-* This will be ignored by tr-lang *-
+-* "This won't do anything" de *-
+```
