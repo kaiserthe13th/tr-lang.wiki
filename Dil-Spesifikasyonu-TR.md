@@ -60,7 +60,7 @@ bir koşula göre tekrarla
 ```py
 10
 :. kpy 0 > iken
-  kpy de
+  kpy de --
 son
 ```
 
